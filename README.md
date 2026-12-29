@@ -17,6 +17,7 @@ The logo is "afig" in letters, in one color. The tape stays beside it, never in 
 ├── index.html      Brand system page
 ├── logo/           "afig" in letters. The main logo
 ├── logo-icon/      The plate beside "afig"
+├── logo-campaign/  The tape in color beside "afig", for campaigns
 ├── symbol/         The tape alone, and the tape stretched flat
 ├── icon/           The red plate and the onyx plate, and the favicons
 └── sheet/          The brand construction sheet
@@ -36,6 +37,15 @@ The logo is "afig" in letters, in one color. The tape stays beside it, never in 
 | `afig-logo-icon-red-on-light` | Red plate, name in black. |
 | `afig-logo-icon-red-on-dark` | Red plate, name in white. |
 | `afig-logo-icon-onyx-on-light` | Onyx plate with the tape in color, name in black. |
+
+### logo-campaign/ · the campaign signature
+
+| File | Use |
+|---|---|
+| `afig-logo-campaign-on-dark` | Tape in color, name in white. **Preferred.** |
+| `afig-logo-campaign-on-light` | Tape in color, name in black. The yellow end nearly disappears on light (1.07:1). |
+
+For campaign pieces only: site opening, video, posts, t-shirts. Everywhere else, use the plate.
 
 ### symbol/ · the tape alone
 
@@ -68,6 +78,8 @@ Every piece comes in SVG, PNG (transparent background) and PDF, unless noted.
 ## Where the files come from
 
 The SVG and PDF files are the official vectors, unchanged, renamed in English. The PNG files are renders of those vectors.
+
+The campaign signature puts two official vectors side by side, the tape in color and the logo, with the height and the gap of the plate. It is not on the construction sheet yet.
 
 Two things were generated for this repository and are not part of the official set: `afig-tape-flat`, redrawn from the measures and the drawing on the construction sheet, and the favicon PNGs, which are straight reductions of the icon vectors.
 
@@ -113,6 +125,7 @@ White on brand red measures 4.78:1 (AA). Brand red on the light background (`#F1
 - No glow, shadow or outline around the icon.
 - Clear space: one and a half times the stem of the "f" on every side (marked as a proposal on the sheet).
 - Minimum sizes: 20 px high for the logo, 32 px high for the logo with icon, 40 px for the tape symbol alone, 16 px for the icon on the plate.
+- Campaign signature: always in color, dark background preferred, tape at least 48 px high. Never with the black, white or one-color tape.
 - On the site and in the menu, only the logo in letters. The icon takes its place only when the menu is collapsed.
 - At most two tapes per screen: progress and the measure. Numbers on the tape only when it is a real measure.
 
