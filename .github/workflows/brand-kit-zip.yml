@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Build the zip
-        run: zip -r afig-brand-kit.zip logo logo-icon symbol icon sheet README.md
+        run: zip -r afig-brand-kit.zip logo logo-icon logo-campaign symbol icon sheet README.md
       - name: Publish to the rolling release
         env:
           GH_TOKEN: ${{ github.token }}
