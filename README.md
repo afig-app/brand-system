@@ -136,4 +136,5 @@ The whole kit in one file: [afig-brand-kit.zip](https://github.com/afig-app/bran
 - Ediz: https://edizeducation.github.io/brand-system/
 - FácilFit: https://facilfit.github.io/brand-system/
 - Pague.lá: https://paguela.github.io/brand-system/
+- trei.no: https://trei-no.github.io/brand-system/
 - Tickou: https://tickou-app.github.io/brand-system/
